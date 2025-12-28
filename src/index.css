@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@font-face {
+  font-family: pacifico;
+  src: url(./assets/fonts/Pacifico-Regular.ttf);
+}
+body {
+  font-family: cursive;
+  background-color: #f4f2ee;
+}
